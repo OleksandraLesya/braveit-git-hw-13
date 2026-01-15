@@ -1,0 +1,1 @@
+Для того щоб встановити Git на ОС Windows: https://git-scm.com/install/windows
